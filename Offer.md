@@ -15,6 +15,14 @@ User is welcome to fill structure with his products' marketing data, and then ch
 
 User can switch template anytime. User is free to edit generated landing. However, user should be warned that editing and switching are mutually exclusive, i.e. he will lose edits if switching.
 
+## Landing generation flow
+
+1. Entering offer title
+2. Entering required marketing data
+3. Adding optional data like product features and testimonials
+4. Choosing a template
+5. Optionally editing generated page
+
 ## Template dev specs
 
 A template should contain placeholders for every bit of standard offer data.
