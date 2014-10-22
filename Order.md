@@ -1,5 +1,3 @@
-# Order
-
 Order is a record of customer's interest expression to accept an [[offer|offer]].
 
 - Placed
