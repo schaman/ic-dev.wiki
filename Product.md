@@ -1,5 +1,3 @@
-# Product
-
 Product represents some valuable asset which user gains access to after placing and authorizing an [[order|order]].
 
 ## Product enjoy
