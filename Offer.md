@@ -11,7 +11,9 @@ Offer contains structured marketing information for landing page (offer data), l
 - intro, outro
 - semantic sections: customer, topic, screenshots, format, authors, reviews, productmap
 
-User is welcome to fill structure with his products' marketing data, and then choose a landing template. The template will be filled with product data automatically.
+User is welcome to fill structure with his products' marketing data, and then choose a landing template. The template will be filled with product data automatically (landing generation).
+
+User can switch template anytime. User is free to edit generated landing. However, user should be warned that editing and switching are mutually exclusive, i.e. he will lose edits if switching.
 
 ## Template dev specs
 
