@@ -1,5 +1,3 @@
-# Offer
-
 Offer is a single marketing effort of selling a set of [[product|product]] options.
 
 One offer = one landing, maybe with split-testing.
