@@ -41,14 +41,14 @@ Price and payment may be replaced with requiring user to perform some other acti
 
 Option can have either a price or a set of required actions. If you want both variants available, you should create two distinct options.
 
-Price may change depending on time. Deadlines and so on goes here. Option may have limited time.
+Price may change depending on time. Deadlines and so on goes here. Option may have limited availability time: startAt / due.
 
 # Order flow
 
 Each option references an [[order|order]] flow. This includes:
 
 - "Your order is placed" page
-  – Please confirm – may include upsell
+  - Please confirm – may include upsell
   - Payment page
 - Order confirmation letter with link to Confirmation page
 - Confirmation page with link to Assets page
