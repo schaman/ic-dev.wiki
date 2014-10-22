@@ -42,4 +42,4 @@ Each option references an [[order|order]] flow. This includes:
 3. Confirmation page with link to Assets page
 4. "You forgot to pay" letter with link to payment page
 
-Asset access pages are controlled by product.
+Asset access pages are controlled by [[product|product]].
