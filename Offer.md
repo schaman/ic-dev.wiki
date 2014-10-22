@@ -48,7 +48,7 @@ Price may change depending on time. Deadlines and so on goes here. Option may ha
 Each option references an [[order|order]] flow. This includes:
 
 - "Your order is placed" page
-  - Please confirm – may include upsell
+  - Please confirm – may include upsell
   - Payment page
 - Order confirmation letter with link to Confirmation page
 - Confirmation page with link to Assets page
