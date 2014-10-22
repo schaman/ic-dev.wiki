@@ -2,7 +2,30 @@ Offer is a single marketing effort of selling a set of [[product|product]] optio
 
 One offer = one landing, maybe with split-testing.
 
-## Options
+# Marketing (offer data)
+
+Offer contains structured marketing information for landing page (offer data), like:
+
+- title, date and place of event (textual)
+- heading: subtitle, video, image
+- intro, outro
+- semantic sections: customer, topic, screenshots, format, authors, reviews, productmap
+
+User is welcome to fill structure with his product' marketing data, and then choose a landing template. The template will be filled with product data automatically.
+
+## Template dev specs
+
+A template should contain placeholders for every bit of standard offer data.
+
+However, some templates are short, e.g. pre-order page with video+form only. This kind of template is also acceptable. User should be warned that it's a "special" template and does not contain every bit of structure.
+
+## Custom data
+
+Some templates contain extra data like schedule, FAQ and other pieces not included in standard data.
+
+Offer should be able to store such custom data with the note that it's special and suitable only for use with particular templates.
+
+# Options
 
 Offer includes options. Each option:
 
@@ -20,24 +43,15 @@ Option can have either a price or a set of required actions. If you want both va
 
 Price may change depending on time. Deadlines and so on goes here. Option may have limited time.
 
-## Marketing
-
-Offer includes marketing information for landing page, like:
-
-- title, date and place of event (textual)
-- heading: subtitle, video, image
-- intro, outro
-- semantic sections: customer, topic, screenshots, format, authors, reviews, productmap
-
-## Order flow
+# Order flow
 
 Each option references an [[order|order]] flow. This includes:
 
-1. "Your order is placed" page
+- "Your order is placed" page
   – Please confirm – may include upsell
   - Payment page
-2. Order confirmation letter with link to Confirmation page
-3. Confirmation page with link to Assets page
-4. "You forgot to pay" letter with link to payment page
+- Order confirmation letter with link to Confirmation page
+- Confirmation page with link to Assets page
+- "You forgot to pay" letter with link to payment page
 
 Asset access pages are controlled by [[product|product]].
