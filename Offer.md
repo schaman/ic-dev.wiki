@@ -23,11 +23,17 @@ User can switch template anytime. User is free to edit generated landing. Howeve
 4. Choosing a template
 5. Optionally editing generated page
 
-## Template dev specs
+## Creating new templates
 
-A template should contain placeholders for every bit of standard offer data.
+You can use a variety of predefined templates. If an existing template is not exactly what you are looking for, you can edit generated page, or make a copy of existing template and edit it, or even create your own template.
 
-However, some templates are short, e.g. pre-order page with video+form only. This kind of template is also acceptable. User should be warned that it's a "special" template and does not contain every bit of structure.
+Creating a template requires some additional knowledge of HTML and Twig, but we have quite simple beginner instructions.
+
+So, you have found a beautiful webpage you would like to convert to landing template.
+
+First of all – you don't have to create a template if you wish to use it only once. You can load it to [[Themes|Themes]] and use it for your offer right away.
+
+If you still wish to use your template with offer functionality, i.e. filling it with your product data automatically, then you should [[create an offer template|Creating an offer template]].
 
 ## Custom data
 
