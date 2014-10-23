@@ -23,6 +23,7 @@ These in-depth docs should be cleaned up and become more user-friendly upon rele
 * invite team members
 * meta.ic blog
 * support
+* bulk mailing
 
 # Master flow gamma – invite partners
 
@@ -31,9 +32,11 @@ These in-depth docs should be cleaned up and become more user-friendly upon rele
 * global shop
 * authors index
 
-# Master flow delta – add extra features
+# Master flow delta – invite authors
 
-* bulk mailing
 * game / quest
+
+# Master flow epsilon - add extra features
+
 * complex products (day-by-day etc)
 * webinar room
