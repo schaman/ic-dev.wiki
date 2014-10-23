@@ -50,7 +50,7 @@ Usage: wget [OPTION]... [URL]...
 Try `wget --help' for more options.
 ```
 
-That means you have wget installed.
+That means you have wget successfully installed.
 
 # Download the page
 
@@ -62,9 +62,9 @@ where `http://example.com` is the webpage of your interest.
 
 By default wget is downloading to the current folder creating subfolder with the website name. Assuming you just ran terminal it will be your home folder.
 
-* Linux: ~/example.com
-* MacOS: Open Finder, then in top menu choose Go -> Home, locate folder named example.com there.
-* Windows: Open your home folder, locate folder named example.com there.
+* **Linux:** ~/example.com
+* **MacOS:** Open Finder, then in top menu choose Go -> Home, locate folder named example.com there.
+* **Windows:** Open your home folder, locate folder named example.com there.
 
 # Check the webpage
 
