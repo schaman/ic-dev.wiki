@@ -83,7 +83,7 @@ If you are sure that you'll always have exactly 3 items, you can just use 3 plac
 ```
 But what if there can be any number of items? In this case data with item #4 and greater will be placed nowhere – there is no such placeholder in your template. And if you have only 2 items, the third bulled will be just lonely hanging without any text next to it.
 
-You need a list!
+You need a **for** loop!
 ```
 <ul>
   {% for item in features.items %}
