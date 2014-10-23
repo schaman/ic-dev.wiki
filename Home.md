@@ -2,4 +2,33 @@ Welcome to the ic-dev wiki!
 
 This wiki contains documentation on iCoach for users – site owners and partners.
 
-While in dev, these docs can contain some excessive development info. These in-depth docs should be cleaned up and become more user-friendly upon release.
+While in dev, these docs can contain some excessive development info.
+These in-depth docs should be cleaned up and become more user-friendly upon release.
+
+# Master flow alpha – use by ourselves
+
+* register/login – use header/footer from meta.ic and include simple forms
+* create new site – login to dash right away, on dashitems check if site is assigned, offer to create a site or join site or start partnering
+* create product
+* generate offer
+* create custom page
+* see stats — visits, orders
+* order flow – order / confirm / accept payment / provide asset
+
+# Master flow beta – invite others
+
+* front page – make with meta.ic
+* dash welcome flow
+* site join flow
+* invite team members
+
+# Master flow gamma – add extra features
+
+* meta.ic blog
+* partner program
+* bulk mailing
+* game / quest
+* complex products (day-by-day etc)
+* site shop
+* global shop
+* authors index
