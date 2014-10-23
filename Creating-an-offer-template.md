@@ -4,7 +4,7 @@ Creating a template requires some additional knowledge of HTML and Twig, but we 
 
 So, you have found a beautiful webpage you would like to convert to landing template.
 
-# Placeholders
+# Understanding placeholders
 
 [[Offer]] data is included into a template via placeholders like this:
 
