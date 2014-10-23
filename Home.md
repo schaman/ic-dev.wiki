@@ -35,6 +35,8 @@ These in-depth docs should be cleaned up and become more user-friendly upon rele
 # Master flow delta – invite authors
 
 * game / quest
+* best practices blog
+* courses for coaches
 
 # Master flow epsilon - add extra features
 
