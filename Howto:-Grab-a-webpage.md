@@ -146,7 +146,7 @@ Notice the file:// schema.
 
 These errors will disappear when you will load the pages from remote location with http:// schema.
 
-**BUT** you still need to fix something. Every widget contains API ID. When a website owner wants to use a widget on his pages, he registers himself on a widget provider's website (Facebook / Google / Yandex / Vk etc.) and obtains his personal API ID. If you will use the grabbed webpage with his API IDs, he will have access to all statistics, comments and so on on YOUR webpage.
+**BUT** you still need to fix something. Every widget contains API ID. When a website owner wants to use a widget on his pages, he registers himself on a widget provider's website (Facebook / Google / Yandex / Vk etc.) and obtains his personal API ID. If you will use the grabbed webpage with his API IDs, he will have access to all statistics and comments on YOUR webpage.
 
 There are two ways to fix it:
 
@@ -176,4 +176,4 @@ new Ya.Metrika({id:23300123, ...
 ga('create', 'UA-47300123-1', 'auto');
 ```
 
-Notice that API ID can be found on some pages more than once, so look carefully. Also, internet is not limited with Facebook and Google, there can more APIs than listed here.
+Notice that API ID can be found on some pages more than once, so look carefully. Also, internet is not limited to Facebook and Google, there can more APIs than listed here.
