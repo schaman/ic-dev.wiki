@@ -6,7 +6,7 @@ Nothing to do, it's already there
 
 ## Mac OS
 
-Open Terminal (Finder -> Applications -> Utilities -> Terminal) and run these commands:
+Open terminal (Finder -> Applications -> Utilities -> Terminal) and run these commands (just copy from here and paste into your terminal window):
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install wget
