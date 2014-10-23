@@ -164,6 +164,10 @@ This option is good for **comment**, **like** and **share** widgets. You need co
 
 Here are some examples of API IDs:
 
+* Facebook
+```
+js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&appId=645740123456789&version=v2.0";
+```
 * VK
 ```
 VK.init({apiId: 4110123, onlyWidgets: true});
