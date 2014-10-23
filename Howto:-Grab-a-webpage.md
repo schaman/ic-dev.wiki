@@ -1,3 +1,5 @@
+This manual explains how to get a fully working copy of some webpage ready to use locally or be uploaded to your website.
+
 # Install wget
 
 ## Linux
