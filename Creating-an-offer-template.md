@@ -86,7 +86,7 @@ But what if there can be any number of items? In this case data with item #4 and
 You need a **for** loop!
 ```
 <ul>
-  {% for item in features.items %}
+  {% for item in features %}
     <li>
       <img src="img/bullet.png"/> {{ item }}
     </li>
