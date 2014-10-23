@@ -16,7 +16,10 @@ However, some templates are short, e.g. pre-order page with video+form only. Thi
 
 ## List of standard placeholders
 
-- offer.title
+```
+offer:
+  title: Sign up to be part of the Webinar of the Year
+```
 
 # Twig
 
