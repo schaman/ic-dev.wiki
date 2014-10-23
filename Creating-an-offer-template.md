@@ -51,6 +51,49 @@ One data piece is often contained in multiple places of a webpage. A conference 
 
 Template with placeholders is a convenient way to deal with it.
 
+# Loops
+
+Sometimes you need to format not just a solid piece of text, but some repeating block. For example, your static page has a list with an image next to each item:
+```
+<ul>
+  <li>
+    <img src="img/bullet.png"/> Awesome feature #1
+  </li>
+  <li>
+    <img src="img/bullet.png"/> Awesome feature #2
+  </li>
+  <li>
+    <img src="img/bullet.png"/> Awesome feature #3
+  </li>
+</ul>
+```
+If you are sure that you'll always have exactly 3 items, you can just use 3 placeholders:
+```
+<ul>
+  <li>
+    <img src="img/bullet.png"/> {{ features.item1 }}
+  </li>
+  <li>
+    <img src="img/bullet.png"/> {{ features.item2 }}
+  </li>
+  <li>
+    <img src="img/bullet.png"/> {{ features.item3 }}
+  </li>
+</ul>
+```
+But what if there can be any number of items? In this case data with item #4 and greater will be placed nowhere – there is no such placeholder in your template. And if you have only 2 items, the third bulled will be just lonely hanging without any text next to it.
+
+You need a list!
+```
+<ul>
+  {% for item in features.items %}
+    <li>
+      <img src="img/bullet.png"/> {{ item }}
+    </li>
+  {% endfor %}
+</ul>
+```
+
 ***
 
 [[Offer]] data is included into a template via placeholders like this:
