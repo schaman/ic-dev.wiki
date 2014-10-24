@@ -11,6 +11,9 @@ Nothing to do, it's already there
 Open terminal (Finder -> Applications -> Utilities -> Terminal) and run these commands (just copy from here and paste into your terminal window):
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+and then
+```
 brew install wget
 ```
 
