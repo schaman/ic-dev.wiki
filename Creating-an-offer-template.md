@@ -1,3 +1,5 @@
+# Moved [here](https://github.com/schaman/icoach-templating/wiki)
+
 # Prerequisites
 
 Creating a template includes some basic HTML writing, but it is okay if you are not too good in it, this instruction contains comprehensive examples.
