@@ -8,11 +8,17 @@ Nothing to do, it's already there
 
 ## Mac OS
 
-Open terminal (Finder -> Applications -> Utilities -> Terminal) and run these commands (just copy from here and paste into your terminal window):
+The suggested and easiest way to install wget is using HomeBrew: http://brew.sh/
+
+### Install HomeBrew
+
+Open terminal (Finder -> Applications -> Utilities -> Terminal) and run this command (just copy from here and paste into your terminal window):
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-and then
+
+### Install Wget
+Run this in terminal:
 ```
 brew install wget
 ```
