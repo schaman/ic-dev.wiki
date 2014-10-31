@@ -9,7 +9,9 @@ Campaign bundle controls how mails are sent. It knows nothing about subscribers,
 
 ## Flow bundle
 
-Flow is a set of campaigns. Flow can be of type:
+### Flow is a set of campaigns
+
+Flow can be of type:
 
 * **Newsletter** – for date-based sending, like daily newspaper or monthly magazine. Every subscriber gets the same message at the same time. In January everyone gets January newsletter.
 * **Chain** – for subscription-date-based sending. Subscriber gets a set of messages after subscription. If I subscribe 01 Nov, I get first message on 01 Nov, second on 02 Nov and so on. If I subscribe on 15 Dec, I get first message on 15 Dec, second on 16 Dec and so on. Each message defines how long it should wait before sending itself.
@@ -19,3 +21,7 @@ Newsletter examples:
 * **Newsletter** – is a regular Newsletter, like monthly company news.
 * **One-timer** – is a Newsletter flow with a single campaign. Like marketing offer for a subset of subscribers.
 * **Eventual** – is a Newsletter for a specific event. For everyone ordered a product.
+
+### Flow is a set of subscribers
+
+Flow defines the subscribers it is sent to.
