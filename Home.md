@@ -23,7 +23,7 @@ These in-depth docs should be cleaned up and become more user-friendly upon rele
 * invite team members
 * meta.ic blog
 * support
-* bulk mailing
+* [[bulk mailing|MailEx]]
 
 # Master flow gamma – invite partners
 
