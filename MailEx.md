@@ -24,4 +24,4 @@ Newsletter examples:
 
 ### Flow is a set of subscribers
 
-Flow defines the subscribers it is sent to.
+Flow defines its **members** – the subscribers it is sent to.
