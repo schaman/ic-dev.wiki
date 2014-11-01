@@ -22,3 +22,8 @@ Bunch of filters
 * It is showed next to customer info. NEXT: Call 17may at 10.00, issued to Masha (or nobody)
 * Soft-holding: customer can be attached to user, but others still can view that customer and un-attach
 * Soft-holded customer hides from stack
+
+# Collaborating
+
+* Info alert if someone else is viewing customer
+* Warning alert if someone else has taken the customer
