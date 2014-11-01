@@ -19,7 +19,9 @@ Being subscriber just means system has your email and you have confirmed that it
 
 Being flow member means you are receiving campaigns from that flow. It does not need any confirmation.
 
-`TODO:` Flow can be **public** or **private**. If the flow is public, subscribers can opt-in, opt-out and see message archive.
+`TODO:`
+* Flow can be **public** or **private**. If the flow is public, subscribers can opt-in, opt-out and see message archive.
+* Flow can be active or achived
 
 ### Bulks / Newsletter
 
