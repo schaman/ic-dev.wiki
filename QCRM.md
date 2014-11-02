@@ -10,8 +10,10 @@ Inspired by GitHub issues.
 
 ## Customer list (stack)
 
-Initial view – newest & planned first.
-Bunch of filters
+* Initial view – newest & planned first.
+* Bunch of filters
+* Predefined – new (no touches), today, mine...
+* Calendar view
 
 ## Customer view
 
