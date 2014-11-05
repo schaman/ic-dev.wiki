@@ -14,6 +14,8 @@ These in-depth docs should be cleaned up and become more user-friendly upon rele
 * create custom page
 * see stats — visits, orders
 * order flow – order / confirm / accept payment / provide asset
+* [manage customer relationships with QCRM](https://github.com/schaman/q/wiki)
+* [bulk mailing with MailEx](https://github.com/schaman/mx/wiki)
 
 # Master flow beta – invite other webmasters
 
@@ -23,7 +25,6 @@ These in-depth docs should be cleaned up and become more user-friendly upon rele
 * invite team members
 * meta.ic blog
 * support
-* [bulk mailing with MailEx](https://github.com/schaman/mx/wiki)
 
 # Master flow gamma – invite partners
 
