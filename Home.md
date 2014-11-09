@@ -10,8 +10,8 @@ These in-depth docs should be cleaned up and become more user-friendly upon rele
 * register/login – use header/footer from meta.ic and include simple forms
 * create new site – login to dash right away, on dashitems check if site is assigned, offer to create a site or join site or start partnering
 * create product
-* generate offer
-* create custom page
+* [generate offer with **YO**](https://github.com/schaman/yo/wiki)
+* [create custom page with **YO**](https://github.com/schaman/yo/wiki)
 * see stats — visits, orders
 * order flow – order / confirm / accept payment / provide asset
 * [manage customer relationships with **QCRM**](https://github.com/schaman/q/wiki)
@@ -29,7 +29,7 @@ These in-depth docs should be cleaned up and become more user-friendly upon rele
 # Master flow gamma – invite partners
 
 * affiliate program
-* site shop
+* [site shop with **YO**](https://github.com/schaman/yo/wiki)
 * global shop
 * authors index
 
