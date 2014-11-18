@@ -24,3 +24,10 @@ Authorized order is one for which customer has completed payment or some other r
 # Order placement
 
 Order does not reference offer in any kind. It contains a copy of all relevant information – products, price, payment conditions – so the offer can be freely changed after some orders have been already placed.
+
+# Order flow
+
+- Product order page (if incoming request is not okay)
+- Thank you + upsell page (thankyou)
+- Confirmation letter (confirmation)
+- Confirmed page + ? (confirmed)
