@@ -7,13 +7,18 @@ These in-depth docs should be cleaned up and become more user-friendly upon rele
 
 # Master flow alpha – use by ourselves
 
+## ic Core
+
+* create product
+* order flow – order / confirm / accept payment / provide asset
+* see stats — visits, orders
+
+## Done with extras
+
 * [x] register/login – use header/footer from meta.ic and include simple forms
 * create new site – login to dash right away, on dashitems check if site is assigned, offer to create a site or join site or start partnering
-* create product
 * [x] [generate offer with **YO**](https://github.com/schaman/yo/wiki)
 * [x] [create custom page with **YO**](https://github.com/schaman/yo/wiki)
-* see stats — visits, orders
-* order flow – order / confirm / accept payment / provide asset
 * [x] [manage customer relationships with **QCRM**](https://github.com/schaman/q/wiki)
 * [x] [bulk mailing with **MailEx**](https://github.com/schaman/mx/wiki)
 
