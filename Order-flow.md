@@ -27,3 +27,8 @@
 
 * Save order
 * Send order confirmation email
+
+# Q's
+
+* How do we confirm subscription for paid / unpaid / appointed users?
+* Do we upsell before or after saving an order on Basic products?
