@@ -28,7 +28,7 @@ Order does not reference offer in any kind. It contains a copy of all relevant i
 # Order flow
 
 - Product order page (if incoming request is not okay)
-- Thank you + upsell page (thankyou)
+- Thank you + upsell page (thankyou) / OR / Payment page
 - Confirmation letter (confirmation)
 - Confirmed page + ? (confirmed)
 - Asset letter
