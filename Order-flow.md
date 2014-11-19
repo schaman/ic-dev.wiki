@@ -1,8 +1,8 @@
 # Flow
 
-Flow is a collection of shots
-Shot has some actions like save order / send email / optin / optout
-Shot is a webpage
+* Flow is a collection of shots
+* Shot has some actions like save order / send email / optin / optout
+* Shot is a webpage
 
 # Flow samples
 
