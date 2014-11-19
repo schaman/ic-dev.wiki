@@ -1,3 +1,5 @@
+# Flow samples
+
 - Product order page (if incoming request is not okay)
 - Thank you + upsell page (thankyou) / OR / Payment page
 - Confirmation letter (confirmation)
@@ -5,7 +7,7 @@
 - Asset letter
 - Asset page
 
-# List-builder w/ optional upsell
+## List-builder w/ optional upsell
 
 * Save order
 * Send opt-in email w/ link to Opt-in page (content editable)
@@ -13,7 +15,7 @@
 * Opt-in confirmed page w/ link to Asset page
 * Asset page (content editable)
 
-# Basic w/ optional upsell
+## Basic w/ optional upsell
 
 * Upsell here
 * Save order
@@ -23,12 +25,12 @@
 * Send payment confirmation email w/ link to Asset page (content editable)
 * Asset page (content editable)
 
-# Appointment
+## Appointment
 
 * Save order
 * Send order confirmation email
 
-# Q's
+## Q's
 
 * How do we confirm subscription for paid / unpaid / appointed users?
 * Do we upsell before or after saving an order on Basic products?
