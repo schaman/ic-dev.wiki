@@ -31,3 +31,5 @@ Order does not reference offer in any kind. It contains a copy of all relevant i
 - Thank you + upsell page (thankyou)
 - Confirmation letter (confirmation)
 - Confirmed page + ? (confirmed)
+- Asset letter
+- Asset page
